@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://rising-star-em4o.onrender.com/api/:path*" },
+    { "source": "/(.*)", "destination": "/" }
+  ]
+}
